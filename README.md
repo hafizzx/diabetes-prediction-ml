@@ -1,4 +1,4 @@
-# Diabetes Prediction System 🩺 # Live Demo: https://diabetes-prediction-by-naive-hafiz.streamlit.app/
+# Diabetes Prediction System 🩺  Live https://diabetes-prediction-by-naive-hafiz.streamlit.app/
 
 A Machine Learning-based Diabetes Prediction System that predicts whether a person is likely to have diabetes based on medical information using **Gaussian Naive Bayes**.
 
